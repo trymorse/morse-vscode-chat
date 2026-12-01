@@ -1,6 +1,6 @@
 # Morse Provider for GitHub Copilot Chat
 
-Use open-weight models like DeepSeek V4.1 Flash, GLM 5.3, Kimi K3.1 Pro, Qwen3 Coder and more in VS Code with GitHub Copilot Chat, served by the [Morse inference API](https://trymorse.ai/inference): private, unrestricted, and open-source inference, uncensored builds included, on an OpenAI-compatible API.
+Use Morse's catalog of uncensored models in VS Code with GitHub Copilot Chat: uncensored builds of DeepSeek, GLM, Kimi, Qwen, Gemma and more, next to the standard open-weight models, all served by the [Morse inference API](https://trymorse.ai/inference). Private, unrestricted, and open-source inference on an OpenAI-compatible API.
 
 ---
 
